@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amougui Adalbert Ariel - Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+  <div class="container nav-wrap">
+    <div class="logo">AA</div>
+
+    <button type="button" class="menu-toggle"
+      onclick="document.querySelector('.nav-links').classList.toggle('active')">
+      ☰
+    </button>
+
+    <ul class="nav-links">
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#apropos">À Propos</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section id="accueil">
+  <div class="container">
+    <div class="hero-icons">
+      <div class="hero-icon">&lt;/&gt;</div>
+      <div class="hero-icon">🎨</div>
+    </div>
+
+    <h3>Bonjour, je suis</h3>
+    <h1>Amougui Adalbert Ariel</h1>
+    <p>Web Designer & Web Developer</p>
+
+    <div class="btn-group">
+      <a href="#contact" class="btn btn-primary">Me Contacter</a>
+      <a href="#projets" class="btn btn-outline">Voir Mes Projets</a>
+    </div>
+
+    <div class="scroll-down">↓</div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="apropos">
+  <div class="container">
+    <div class="section-title"><h2>À Propos</h2></div>
+
+    <div class="grid-2">
+      <div>
+        <p>Étudiant passionné en développement web et design à l'IUT de Douala, je combine créativité et expertise technique pour créer des expériences web exceptionnelles.</p>
+
+        <p style="margin-top:16px">
+          Mon approche allie design moderne et développement performant, en utilisant les dernières technologies pour donner vie à des projets innovants et fonctionnels.
+        </p>
+
+        <div class="info-list">
+          <div class="info-item">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v4a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-4"/>
+            </svg>
+            Étudiant à l'IUT de Douala
+          </div>
+
+          <div class="info-item">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            Douala, Cameroun
+          </div>
+
+          <div class="info-item">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            689077202
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-card card">
+        <div class="stat"><span>Expérience</span><span>En Formation</span></div>
+        <div class="stat"><span>Projets Complétés</span><span>15+</span></div>
+        <div class="stat"><span>Technologies Maîtrisées</span><span>20+</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container">
+
+    <div class="contact-wrap">
+
+      <div class="contact-info">
+        <h3>Informations de Contact</h3>
+
+        <div class="contact-card">
+          <div class="contact-icon">📧</div>
+          <div class="contact-text"><small>Email: </small>adalbertamougui@icloud.com</div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">📞</div>
+          <div class="contact-text"><small>Téléphone: </small>689077202</div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">📍</div>
+          <div class="contact-text"><small>Localisation: </small>Douala, Cameroun</div>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <form class="card" onsubmit="event.preventDefault()">
+        <div class="form-group">
+          <label>Nom</label>
+          <input type="text" placeholder="Votre nom" required>
+        </div>
+
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="votre.email@exemple.com" required>
+        </div>
+
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="Votre message..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-submit">
+          ➤ Envoyer le Message
+        </button>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    Créé avec <span class="heart">♥</span> par Amougui Adalbert Ariel<br>
+    <small>© 2026 Tous droits réservés</small>
+  </div>
+</footer>
+
+<script>
+// Smooth scroll sécurisé + menu mobile
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    const nav = document.querySelector('.nav-links');
+    if (nav) nav.classList.remove('active');
+  });
+});
+</script>
+
+</body>
+</html>
